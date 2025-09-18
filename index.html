@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的待办事项</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container loading">
+        <header>
+            <h1>我的待办事项</h1>
+        </header>
+        
+        <main>
+            <!-- 添加任务区域 -->
+            <section class="add-task">
+                <div class="add-task-container">
+                    <span class="add-task-label">添加新任务</span>
+                    <div class="input-group">
+                        <input type="text" id="todo-input" placeholder="请输入新任务..." />
+                        <button id="add-btn" class="add-btn">添加 +</button>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 任务列表区域 -->
+            <section class="todo-section">
+                <div class="todo-header">
+                    <h2>任务列表</h2>
+                    <span class="task-count">共 0 项任务</span>
+                </div>
+                
+                <!-- 过滤器标签 -->
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">全部</button>
+                    <button class="filter-btn" data-filter="pending">未完成</button>
+                    <button class="filter-btn" data-filter="completed">已完成</button>
+                </div>
+                
+                <!-- 任务列表 -->
+                <div class="todo-list">
+                    <div id="empty-state" class="empty-state">
+                        <p>暂无任务，添加一个新任务开始吧！</p>
+                    </div>
+                    <ul id="todo-items">
+                        <!-- 任务项将在这里动态生成 -->
+                    </ul>
+                </div>
+                
+                <!-- 批量操作按钮 -->
+                <div class="bulk-actions">
+                    <button class="action-btn danger" id="clear-completed">清除已完成</button>
+                    <button class="action-btn danger" id="clear-all">清空所有</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
